@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pomachka58</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Onest:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #eef3e6;
+    --ink: #17261c;
+    --accent: #6b3fa0;
+    --sun: #f2c94c;
+    --muted: #4d5f52;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Onest", system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+  main { max-width: 860px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 {
+    font-family: "Unbounded", sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.6rem, 11vw, 6.5rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    word-break: break-word;
+  }
+  h1 span { background: var(--sun); padding: 0 0.12em; }
+  .lead { max-width: 34em; margin-top: 24px; color: var(--muted); }
+  h2 { font-family: "Unbounded", sans-serif; font-size: 1.4rem; margin: 64px 0 16px; }
+  .projects { display: grid; gap: 14px; }
+  .project {
+    border: 2px solid var(--ink);
+    padding: 18px 20px;
+    background: #fff;
+  }
+  .project b { display: block; font-size: 1.1rem; }
+  .project p { color: var(--muted); font-size: 0.95rem; }
+  button {
+    font: inherit; font-weight: 600;
+    background: var(--accent); color: #fff;
+    border: 0; padding: 14px 22px; cursor: pointer;
+    transition: transform 0.1s;
+  }
+  button:active { transform: scale(0.96); }
+  button:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  #count { font-family: "Unbounded", sans-serif; font-size: 1.6rem; margin-left: 14px; }
+  a { color: var(--accent); font-weight: 600; }
+  footer { margin-top: 72px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Poma<span>chka</span>58</h1>
+  <p class="lead">Привет! Это мой сайт на GitHub Pages. Здесь я буду показывать свои проекты.</p>
+
+  <h2>Проекты</h2>
+  <div class="projects">
+    <div class="project"><b>Проект 1</b><p>Здесь будет описание первого проекта.</p></div>
+    <div class="project"><b>Проект 2</b><p>Здесь будет описание второго проекта.</p></div>
+    <div class="project"><b>Проект 3</b><p>Здесь будет описание третьего проекта.</p></div>
+  </div>
+
+  <h2>Попробуй кнопку</h2>
+  <button id="btn">Нажми меня</button><span id="count">0</span>
+
+  <h2>Контакты</h2>
+  <p>Мой GitHub: <a href="https://github.com/Pomachka58BW">Pomachka58BW</a></p>
+
+  <footer>© 2026 Pomachka58</footer>
+</main>
+<script>
+  var n = 0;
+  document.getElementById("btn").addEventListener("click", function () {
+    n++;
+    document.getElementById("count").textContent = n;
+  });
+</script>
+</body>
+</html>
